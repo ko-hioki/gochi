@@ -1,0 +1,190 @@
+.debug-panel {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  font-family: 'Courier New', monospace;
+}
+
+.debug-toggle {
+  background: linear-gradient(45deg, #ff4081, #f50057);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 15px rgba(245, 0, 87, 0.4);
+  transition: all 0.3s ease;
+}
+
+.debug-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 0, 87, 0.6);
+}
+
+.debug-content {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  width: 350px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.95);
+  color: #00ff00;
+  border: 2px solid #00ff00;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.debug-content h3 {
+  margin: 0 0 20px 0;
+  color: #00ffff;
+  text-align: center;
+  border-bottom: 1px solid #00ff00;
+  padding-bottom: 10px;
+}
+
+.debug-content h4 {
+  margin: 15px 0 10px 0;
+  color: #ffff00;
+  font-size: 0.9rem;
+}
+
+.debug-section {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background: rgba(0, 255, 0, 0.05);
+}
+
+.debug-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.debug-buttons button {
+  background: #333;
+  color: #00ff00;
+  border: 1px solid #00ff00;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.debug-buttons button:hover {
+  background: #00ff00;
+  color: #000;
+}
+
+.debug-buttons button.danger {
+  border-color: #ff4444;
+  color: #ff4444;
+}
+
+.debug-buttons button.danger:hover {
+  background: #ff4444;
+  color: #fff;
+}
+
+.debug-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+}
+
+.stat-row span {
+  min-width: 60px;
+  color: #00ffff;
+}
+
+.stat-row button {
+  background: #333;
+  color: #00ff00;
+  border: 1px solid #00ff00;
+  padding: 3px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.7rem;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.stat-row button:hover {
+  background: #00ff00;
+  color: #000;
+}
+
+.debug-info {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #666;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  font-size: 0.8rem;
+}
+
+.info-grid div {
+  color: #00ffff;
+}
+
+/* スクロールバー */
+.debug-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.debug-content::-webkit-scrollbar-track {
+  background: #333;
+}
+
+.debug-content::-webkit-scrollbar-thumb {
+  background: #00ff00;
+  border-radius: 3px;
+}
+
+.debug-content::-webkit-scrollbar-thumb:hover {
+  background: #00ffff;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 768px) {
+  .debug-panel {
+    top: 10px;
+    right: 10px;
+  }
+  
+  .debug-content {
+    width: 300px;
+    max-height: 70vh;
+    padding: 15px;
+  }
+  
+  .debug-toggle {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+  
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
