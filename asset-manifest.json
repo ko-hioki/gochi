@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gochi/static/css/main.3f94e777.css",
+    "main.js": "/gochi/static/js/main.375b69e3.js",
+    "static/js/453.f775cf15.chunk.js": "/gochi/static/js/453.f775cf15.chunk.js",
+    "index.html": "/gochi/index.html",
+    "main.3f94e777.css.map": "/gochi/static/css/main.3f94e777.css.map",
+    "main.375b69e3.js.map": "/gochi/static/js/main.375b69e3.js.map",
+    "453.f775cf15.chunk.js.map": "/gochi/static/js/453.f775cf15.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3f94e777.css",
+    "static/js/main.375b69e3.js"
+  ]
+}
